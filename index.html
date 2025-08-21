@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js Task Manager</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="logo" id="cosmicLogo">
+                <span>C</span>
+                <span>O</span>
+                <span>S</span>
+                <span>M</span>
+                <span>I</span>
+                <span>C</span>
+                <span class="logo-spacer"></span>
+                <span>T</span>
+                <span>A</span>
+                <span>S</span>
+                <span>K</span>
+                <span>S</span>
+            </h1>
+            <p class="tagline"> one task at a time</p>
+        </header>
+
+        <div class="main-content">
+            <div class="task-input-section">
+                <h2><i class="fas fa-rocket"></i> Launch New Task</h2>
+                <div class="input-group">
+                    <div class="input-field">
+                        <input type="text" id="taskInput" placeholder="Enter mission description...">
+                        <div class="input-underline"></div>
+                    </div>
+                    <div class="input-field">
+                        <select id="categorySelect">
+                            <option value="Work">Work</option>
+                            <option value="Personal">Personal</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Health">Health</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <div class="input-underline"></div>
+                    </div>
+                    <div class="input-field">
+                        <input type="date" id="dueDate">
+                        <div class="input-underline"></div>
+                    </div>
+                    <button id="addTaskBtn" class="add-btn">
+                        <i class="fas fa-plus"></i> Launch Task
+                    </button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h2><i class="fas fa-satellite"></i> Task Control</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Missions</button>
+                    <button class="filter-btn" data-filter="Work">Work</button>
+                    <button class="filter-btn" data-filter="Personal">Personal</button>
+                    <button class="filter-btn" data-filter="Shopping">Shopping</button>
+                    <button class="filter-btn" data-filter="Health">Health</button>
+                    <button class="filter-btn" data-filter="Other">Other</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+
+            <div class="tasks-section">
+                <h2><i class="fas fa-stars"></i> Active Tasks</h2>
+                <div id="tasksContainer" class="tasks-container">
+                    <!-- Tasks will be added here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="comet" id="comet"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
